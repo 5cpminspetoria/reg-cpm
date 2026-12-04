@@ -1,0 +1,10 @@
+{
+  "name": "Reg CPM",
+  "short_name": "Reg CPM",
+  "description": "Sistema de Registro Fotográfico de Alterações",
+  "start_url": "https://script.google.com/a/macros/escola.pr.gov.br/s/AKfycbyHvRKQDLhMZxTrDx4LAbR0KjDq8hYRp6w44ImdNI21eyya53o3x7UxVTQjEe2IQ3yH/exec",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#174477"
+}
